@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoDroid IMO</string>
+    <string name="accessibility_service_description">AutoDroid IMO Accessibility Service automates Multi Space clone navigation, media drain inspection, and chat history scanning with an on-screen floating stop controller.</string>
+</resources>
